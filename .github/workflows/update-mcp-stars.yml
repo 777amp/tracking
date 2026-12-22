@@ -51,9 +51,3 @@ jobs:
             echo "No changes detected."
           fi
           
-- name: Notify
-  if: always()
-  uses: 777amp/actions/notify/bark@main
-  with:
-    device-key: ${{ secrets.BARK_DEVICE_KEY }}
-    status: ${{ job.status }}
